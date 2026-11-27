@@ -141,6 +141,8 @@ static double run_single_trial(primitive_t prim, int num_threads, long long tota
     return t_end - t_start;
 }
 
+// gcc benchmark.c platform_thread.c -o benchmark -pthread
+// ./benchmark
 int main(int argc, char **argv) {
     const char *out_path = (argc > 1) ? argv[1] : "resultados.csv";
 

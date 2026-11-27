@@ -82,6 +82,12 @@ static int run_test(sync_mode_t mode, const char *label) {
     return (counter == expected) ? 0 : 1;
 }
 
+// # Linux / macOS
+// gcc -I../code test_sync.c ../code/platform_thread.c -o test_sync -pthread
+
+// # Windows (MinGW)
+// gcc -I../code test_sync.c ../code/platform_thread.c -o test-sync.exe
+
 int main(void) {
     int r1 = run_test(MODE_MUTEX, "MUTEX");
     int r2 = run_test(MODE_SPIN,  "SPINLOCK");
