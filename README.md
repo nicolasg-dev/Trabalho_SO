@@ -1,14 +1,76 @@
-# Trabalho de Sistemas Operacionais
+<h1 align="center">🖥️ Trabalho de Sistemas Operacionais</h1>
 
-Alunos:
+<p align="center">
+  <img src="https://img.shields.io/badge/Linguagem-C-blue?logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Compilador-GCC-orange?logo=gnu&logoColor=white" alt="GCC">
+  <img src="https://img.shields.io/badge/Plataformas-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Plataformas">
+</p>
 
-Julia Marques Santos – 12411BCC080;
-Maria Cecília Rodrigues Oliveira Rosa – 12321BCC044;
-Nicolas Garcia de Souza Rodrigues – 12421BCC019.
+---
 
-# Regras de compilação:
+## 👥 Alunos
 
-Dentro da pasta code para compilar o benchmark:
+| Nome                                      | Matrícula     |
+| ----------------------------------------- | ------------- |
+| Julia Marques Santos                      | 12411BCC080   |
+| Maria Cecília Rodrigues Oliveira Rosa     | 12321BCC044   |
+| Nicolas Garcia de Souza Rodrigues         | 12421BCC019   |
 
+---
+
+## 📁 Estrutura do projeto
+
+```
+.
+├── code/
+│   ├── benchmark.c
+│   └── platform_thread.c
+└── testes/
+    └── test_sync.c
+```
+
+---
+
+## ⚙️ Regras de compilação
+
+### 🚀 Benchmark
+
+Dentro da pasta `code`, compile o benchmark:
+
+**🐧 Linux / 🍎 macOS**
+
+```bash
 gcc benchmark.c platform_thread.c -o benchmark -pthread
 ./benchmark
+```
+
+**🪟 Windows (MinGW)**
+
+```bash
+gcc benchmark.c platform_thread.c -o benchmark.exe
+./benchmark.exe
+```
+
+---
+
+### 🧪 Teste de sincronização
+
+Dentro da pasta `testes`, compile o arquivo `test_sync`:
+
+**🐧 Linux / 🍎 macOS**
+
+```bash
+gcc -I../code test_sync.c ../code/platform_thread.c -o test_sync -pthread
+./test_sync
+```
+
+**🪟 Windows (MinGW)**
+
+```bash
+gcc -I../code test_sync.c ../code/platform_thread.c -o test_sync.exe
+./test_sync.exe
+```
+
+---
+
+> 💡 **Dica:** a flag `-I../code` indica ao compilador onde encontrar os headers da pasta `code`.
