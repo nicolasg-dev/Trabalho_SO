@@ -4,7 +4,10 @@
   <img src="https://img.shields.io/badge/Linguagem-C-blue?logo=c&logoColor=white" alt="C">
   <img src="https://img.shields.io/badge/Compilador-GCC-orange?logo=gnu&logoColor=white" alt="GCC">
   <img src="https://img.shields.io/badge/Plataformas-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Plataformas">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-Gerado%20por%20IA-red" alt="Código gerado por IA">
 </p>
+
+> ⚠️ **Aviso:** o código-fonte deste projeto (`benchmark.c`, `platform_thread.c` e `test_sync.c`) foi **gerado por inteligência artificial**.
 
 ---
 
@@ -15,6 +18,12 @@
 | Julia Marques Santos                      | 12411BCC080   |
 | Maria Cecília Rodrigues Oliveira Rosa     | 12321BCC044   |
 | Nicolas Garcia de Souza Rodrigues         | 12421BCC019   |
+
+---
+
+## 🤖 Uso de Inteligência Artificial
+
+Todo o código C presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação**.
 
 ---
 
