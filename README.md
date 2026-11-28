@@ -23,7 +23,7 @@
 
 ## 🤖 Uso de Inteligência Artificial
 
-Todo o código presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação**.
+Todo o código presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação (do código)**.
 
 ---
 
