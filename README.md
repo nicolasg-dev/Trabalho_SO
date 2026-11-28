@@ -23,9 +23,9 @@
 
 ## 🤖 Uso de Inteligência Artificial
 
-O grupo começou a implementação do **mutex** por conta própria. Essa tentativa está registrada em um repositório separado:
+O grupo começou a implementação do **mutex** e do **spin-lock** por conta própria. Essa tentativa está registrada em um repositório separado:
 
-👉 **[github.com/nicolasg-dev/Mutex-C](https://github.com/nicolasg-dev/Mutex-C)**
+👉 **[github.com/nicolasg-dev/Mutex-Spin](https://github.com/nicolasg-dev/Mutex-Spin)**
 
 Como o tempo disponível foi curto, o grupo recorreu a uma ferramenta de inteligência artificial para **gerar a versão final do código**, unindo as implementações de **mutex** e **spin-lock** em um único benchmark. Todo o código C e o script em Python presentes neste repositório vieram dessa geração.
 
