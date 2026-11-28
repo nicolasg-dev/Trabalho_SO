@@ -34,8 +34,14 @@ Todo o código C presente neste repositório foi gerado por uma ferramenta de in
 ├── code/
 │   ├── benchmark.c
 │   └── platform_thread.c
-└── testes/
-    └── test_sync.c
+├── dados/
+├── experimentos/
+├── testes/
+│   └── test_sync.c
+├── video/
+│   └── link_video.txt
+├── README.md
+└── Relatorio-SO.pdf
 ```
 
 ---
