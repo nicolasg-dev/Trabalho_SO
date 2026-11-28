@@ -7,10 +7,6 @@
   <img src="https://img.shields.io/badge/C%C3%B3digo-Gerado%20por%20IA-red" alt="Código gerado por IA">
 </p>
 
-> ⚠️ **Aviso:** o código-fonte deste projeto (`benchmark.c`, `platform_thread.c`, `test_sync.c` e `analisar_resultados.py`) foi **gerado por inteligência artificial**.
-
----
-
 ## 👥 Alunos
 
 | Nome                                      | Matrícula     |
