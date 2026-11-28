@@ -7,6 +7,10 @@
   <img src="https://img.shields.io/badge/C%C3%B3digo-Gerado%20por%20IA-red" alt="Código gerado por IA">
 </p>
 
+> ⚠️ **Aviso:** a versão final do código deste repositório (`benchmark.c`, `platform_thread.c`, `test_sync.c` e `analisar_resultados.py`) foi **gerada por inteligência artificial**, a partir de uma tentativa de implementação feita pelo grupo. Veja a seção [Uso de Inteligência Artificial](#-uso-de-inteligência-artificial).
+
+---
+
 ## 👥 Alunos
 
 | Nome                                      | Matrícula     |
@@ -19,7 +23,13 @@
 
 ## 🤖 Uso de Inteligência Artificial
 
-O código presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação (do código)**.
+O grupo começou a implementação do **mutex** por conta própria. Essa tentativa está registrada em um repositório separado:
+
+👉 **[github.com/nicolasg-dev/Mutex-C](https://github.com/nicolasg-dev/Mutex-C)**
+
+Como o tempo disponível foi curto, o grupo recorreu a uma ferramenta de inteligência artificial para **gerar a versão final do código**, unindo as implementações de **mutex** e **spin-lock** em um único benchmark. Todo o código C e o script em Python presentes neste repositório vieram dessa geração.
+
+Os integrantes utilizaram esse código para compilar, executar os experimentos e analisar os resultados apresentados no relatório.
 
 ---
 
