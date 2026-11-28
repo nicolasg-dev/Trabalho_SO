@@ -40,6 +40,13 @@ Todo o código C presente neste repositório foi gerado por uma ferramenta de in
 
 ---
 
+## 🔗 Material no Drive
+
+- [📄 Visualizar no Drive](https://drive.google.com/file/d/16tAeGy0EL7t8oRUasqCOIShVBSubgZWc/view?usp=sharing)
+- [⬇️ Baixar direto](https://drive.google.com/uc?export=download&id=16tAeGy0EL7t8oRUasqCOIShVBSubgZWc)
+
+---
+
 ## ⚙️ Regras de compilação
 
 ### 🚀 Benchmark
