@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/C%C3%B3digo-Gerado%20por%20IA-red" alt="Código gerado por IA">
 </p>
 
-> ⚠️ **Aviso:** o código-fonte deste projeto (`benchmark.c`, `platform_thread.c` e `test_sync.c`) foi **gerado por inteligência artificial**.
+> ⚠️ **Aviso:** o código-fonte deste projeto (`benchmark.c`, `platform_thread.c`, `test_sync.c` e `analisar_resultados.py`) foi **gerado por inteligência artificial**.
 
 ---
 
@@ -23,7 +23,7 @@
 
 ## 🤖 Uso de Inteligência Artificial
 
-Todo o código C presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação**.
+Todo o código presente neste repositório foi gerado por uma ferramenta de inteligência artificial. Os integrantes do grupo utilizaram o código gerado para compilar, executar e analisar os resultados, mas **não são os autores da implementação**.
 
 ---
 
@@ -32,16 +32,29 @@ Todo o código C presente neste repositório foi gerado por uma ferramenta de in
 ```
 .
 ├── code/
-│   ├── benchmark.c
-│   └── platform_thread.c
+│   ├── analisar_resultados.py    # Script de análise e geração dos gráficos
+│   ├── benchmark.c               # Código-fonte do benchmark
+│   ├── benchmark                 # Executável (Linux)
+│   ├── benchmark.exe             # Executável (Windows)
+│   ├── platform_thread.c         # Camada de abstração de threads (implementação)
+│   └── platform_thread.h         # Camada de abstração de threads (header)
 ├── dados/
+│   ├── resultados_linux.csv      # Resultados brutos no Linux
+│   └── resultados_windows.csv    # Resultados brutos no Windows
 ├── experimentos/
+│   ├── cruzamento_spin_mutex_linux.png
+│   ├── cruzamento_spin_mutex_windows.png
+│   ├── vazao_vs_threads_linux.png
+│   ├── vazao_vs_threads_windows.png
+│   └── resumo_estatistico.csv    # Resumo estatístico dos resultados
 ├── testes/
-│   └── test_sync.c
+│   ├── test_sync.c               # Código-fonte do teste de sincronização
+│   ├── test_sync                 # Executável (Linux)
+│   └── test_sync.exe             # Executável (Windows)
 ├── video/
-│   └── link_video.txt
+│   └── link_video.txt            # Link do vídeo de apresentação
 ├── README.md
-└── Relatorio-SO.pdf
+└── Relatorio-SO.pdf              # Relatório do trabalho
 ```
 
 ---
